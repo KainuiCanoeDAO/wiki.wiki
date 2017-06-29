@@ -1,1 +1,1 @@
-Welcome to the Kainui Canoe DAO wiki!
+# Welcome to the Kainui Canoe DAO wiki!
